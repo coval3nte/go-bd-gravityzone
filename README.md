@@ -1,4 +1,4 @@
-<img src="/.github/assets/banner.svg" width="400px" align="center" />
+<img src="/.github/assets/banner.svg" width="400px" align="right" />
 
 ### go-bd-gravityzone
 
