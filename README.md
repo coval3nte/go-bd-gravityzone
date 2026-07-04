@@ -64,4 +64,4 @@ helpers/    small shared utilities
 
 ## License
 
-MIT
+[MIT](./LICENSE)
